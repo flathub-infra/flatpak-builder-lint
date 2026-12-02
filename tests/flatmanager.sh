@@ -32,11 +32,10 @@ clean_up() {
 run_test() {
     local test_desc="$1"
     local expected_error="$2"
+    local check_type="${3:-repo}"
 
-    export FLAT_MANAGER_BUILD_ID=0
-    export FLAT_MANAGER_BUILD_INFO='{"build":{"repo":"test","token_type":"app"},"build_refs":[{"ref_name":"app/org.flathub.gui/x86_64/test"}]}'
     local result
-    result="$(flatpak run --env=FLATPAK_BUILDER_LINT=skip-eol-runtime-checks,skip-policy-enforcement --command=flatpak-builder-lint org.flatpak.Builder//localtest --exceptions repo repo \
+    result="$(flatpak run --env=FLATPAK_BUILDER_LINT=skip-eol-runtime-checks,skip-policy-enforcement --command=flatpak-builder-lint org.flatpak.Builder//localtest --exceptions "$check_type" "$check_type" \
         | jq -r '.errors|.[]' | xargs)"
 
     if [ -z "$expected_error" ]; then
@@ -132,6 +131,8 @@ cd "$TOP_DIR" || exit
 cd "$TEST_REPO" || true
 run_build
 
+export FLAT_MANAGER_BUILD_ID=0
+export FLAT_MANAGER_BUILD_INFO='{"build":{"repo":"test","token_type":"app"},"build_refs":[{"ref_name":"app/org.flathub.gui/x86_64/test"}]}'
 run_test "Test 1" "appstream-no-flathub-manifest-key" || exit 1
 
 gzip -df repo/appstream/x86_64/appstream.xml.gz || true
@@ -158,12 +159,26 @@ fi
 
 run_test "Test 2" "" || exit 1
 
+unset FLAT_MANAGER_BUILD_ID FLAT_MANAGER_BUILD_INFO
+
+gzip -df builddir/files/share/app-info/xmls/org.flathub.gui.xml.gz
+xmlstarlet ed --subnode "/components/component" --type elem -n custom \
+    --subnode "/components/component/custom" --type elem -n value -v \
+    "https://raw.githubusercontent.com/flathub-infra/flatpak-builder-lint/240fe03919ed087b24d941898cca21497de0fa49/tests/repo/min_success_metadata/gui-app/org.flathub.gui.yaml" \
+    builddir/files/share/app-info/xmls/org.flathub.gui.xml |
+    xmlstarlet ed --insert //custom/value --type attr -n key -v flathub::manifest > \
+    builddir/files/share/app-info/xmls/org.flathub.gui-out.xml
+mv builddir/files/share/app-info/xmls/org.flathub.gui-out.xml builddir/files/share/app-info/xmls/org.flathub.gui.xml
+gzip builddir/files/share/app-info/xmls/org.flathub.gui.xml
+flatpak build-export repo builddir
+
+run_test "Test 3" "" builddir || exit 1
+run_test "Test 4" "" repo || exit 1
+
 cd "$TOP_DIR" || exit
 if [ -z "${GITHUB_ACTIONS:-}" ]; then
     flatpak remove -y --noninteractive org.flatpak.Builder//localtest || true
 fi
 [ "${NO_CLEAN_UP:-0}" != "1" ] && clean_up
-
-unset FLAT_MANAGER_BUILD_ID FLAT_MANAGER_BUILD_INFO
 
 echo "All tests passed. 🎉"

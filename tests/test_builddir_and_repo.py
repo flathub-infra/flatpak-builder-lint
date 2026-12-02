@@ -448,6 +448,12 @@ def test_appstream_manifest_url_checked_for_direct_upload(
     assert manifest_url_calls(mock_domainutils["check_url"])
 
 
+@pytest.fixture
+def flathub_pipeline(monkeypatch: MonkeyPatch) -> None:
+    monkeypatch.setattr("flatpak_builder_lint.config.is_flathub_pipeline", lambda: True)
+
+
+@pytest.mark.usefixtures("flathub_pipeline")
 def test_appstream_manifest_key_rejected_for_non_direct_upload(
     check_type: str, tmp_testdir: str, mock_domainutils: dict[str, MagicMock]
 ) -> None:
@@ -462,6 +468,7 @@ def test_appstream_manifest_key_rejected_for_non_direct_upload(
     assert not manifest_url_calls(mock_domainutils["check_url"])
 
 
+@pytest.mark.usefixtures("flathub_pipeline")
 def test_appstream_manifest_key_mixed_case_rejected(
     check_type: str, tmp_testdir: str, mock_domainutils: dict[str, MagicMock]
 ) -> None:
@@ -484,6 +491,7 @@ def test_appstream_manifest_key_mixed_case_rejected(
     assert not manifest_url_calls(mock_domainutils["check_url"])
 
 
+@pytest.mark.usefixtures("flathub_pipeline")
 def test_appstream_manifest_key_rejected_when_provenance_unknown(
     check_type: str, tmp_testdir: str, mock_domainutils: dict[str, MagicMock]
 ) -> None:
@@ -497,6 +505,24 @@ def test_appstream_manifest_key_rejected_when_provenance_unknown(
     assert "appstream-flathub-manifest-key-not-allowed" in set(ret["errors"])
     assert not manifest_url_calls(mock_domainutils["check_url"])
     assert mock_build.called
+
+
+def test_appstream_manifest_url_checked_outside_flathub_pipeline(
+    check_type: str,
+    tmp_testdir: str,
+    mock_domainutils: dict[str, MagicMock],
+    monkeypatch: MonkeyPatch,
+) -> None:
+    monkeypatch.delenv("REPO", raising=False)
+    monkeypatch.delenv("FLAT_MANAGER_BUILD_ID", raising=False)
+    mock_domainutils["check_url"].return_value = (False, "Status: 404 | Body: Not Found")
+    testdir = "tests/builddir/appstream-manifest-url-unreachable"
+    move_files(testdir)
+    create_catalogue(testdir, "org.flathub.appstream_manifest_url_unreachable.xml")
+    ret = rc(testdir, check_type, tmp_testdir)
+    errors = set(ret["errors"])
+    assert "appstream-flathub-manifest-key-not-allowed" not in errors
+    assert "appstream-flathub-manifest-url-not-reachable" in errors
 
 
 def test_appstream_manifest_key_absent_is_allowed_for_non_direct_upload(

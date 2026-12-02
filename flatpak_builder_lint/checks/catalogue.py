@@ -59,7 +59,7 @@ class MetainfoCheck(Check):
             manifest_key = appstream.get_manifest_key(appstream_path)
 
             if appstream.has_manifest_key(appstream_path):
-                if not flatmanager.is_direct_upload_build():
+                if config.is_flathub_pipeline() and not flatmanager.is_direct_upload_build():
                     self.errors.add("appstream-flathub-manifest-key-not-allowed")
                     self.info.add(
                         "appstream-flathub-manifest-key-not-allowed: The flathub::manifest tag"
