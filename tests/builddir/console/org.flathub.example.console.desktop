@@ -4,3 +4,4 @@ Type=Application
 Name=Console
 Hidden=true
 NoDisplay=false
+DBusActivatable=true
