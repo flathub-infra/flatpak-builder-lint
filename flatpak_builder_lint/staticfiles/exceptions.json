@@ -1,4 +1,9 @@
 {
+    "io.github.consolonia.Edit.NET": {
+        "stable": {
+            "appid-url-not-reachable": "Repo path includes Edit.NET which is application name."
+        }
+    },
     "io.tether.QVAC.Workbench": {
         "*": {
             "flathub-json-automerge-enabled": "Peer-to-peer application requiring timely client updates for compatibility."
