@@ -778,7 +778,8 @@
     },
     "com.github.rafostar.Clapper": {
         "stable": {
-            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "runtime-is-eol-org.gnome.Platform-47": "Runtime 51 update reverted in flathub/com.github.rafostar.Clapper#91; upstream is not ready to move off 47"
         }
     },
     "com.github.raibtoffoletto.litteris": {
