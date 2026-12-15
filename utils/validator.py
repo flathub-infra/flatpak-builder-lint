@@ -52,6 +52,7 @@ EXP_PREFIX = (
     "appid-unprefixed-bundled-extension-*",
     "finish-args-*-filesystem-access",
     "module-*-source-dir-not-allowed",
+    "runtime-is-eol-*",
 )
 
 

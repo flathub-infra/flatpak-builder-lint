@@ -178,10 +178,10 @@ class EolRuntimeCheck(Check):
             self.info.add(f"{update_msg}: Please consider updating to the latest runtime version")
 
         if comp_ref in eols_runtimes:
-            base_msg = f"runtime-is-eol-{splits[0]}-{splits[2]}"
             if self._is_eol_by_n_versions(comp_ref, active_runtimes) is True:
-                self.errors.add(base_msg)
+                self.errors.add(f"runtime-is-eol-{splits[0]}-{splits[2]}")
                 return
+            base_msg = f"runtime-is-eol-{splits[0]}-{splits[2]}"
             self.warnings.add(base_msg)
             self.info.add(
                 f"{base_msg}: Please consider updating to a supported runtime version. "
