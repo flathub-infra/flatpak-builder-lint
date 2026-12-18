@@ -33,6 +33,7 @@ class FinishArgsCheck(Check):
             "if:all:!has-input-device": "fallback-dev-input-to-dev-all",
             "if:all:!has-usb-device": "fallback-dev-usb-to-dev-all",
             "if:usb:!has-usb-portal": "fallback-dev-usb-to-usb-portal",
+            "if:ipc:!has-wayland": "fallback-share-ipc-if-not-wayland",
         }
 
         cond_perms = {
@@ -52,6 +53,36 @@ class FinishArgsCheck(Check):
         present_cond_perm_idents = {
             allowed_cond_perms[perm] for perm in cond_perms if perm in allowed_cond_perms
         }
+
+        if "ipc" in finish_args["share"]:
+            if "fallback-share-ipc-if-not-wayland" in present_cond_perm_idents:
+                self.errors.add("finish-args-share-ipc-and-conditional")
+                self.info.add(
+                    "finish-args-share-ipc-and-conditional: Remove one, depending on intent."
+                )
+
+            if "fallback-x11" in finish_args["socket"]:
+                self.warnings.add("finish-args-share-ipc-should-use-conditional-with-fallback-x11")
+                self.info.add(
+                    "finish-args-share-ipc-should-use-conditional-with-fallback-x11: Switch to"
+                    + " `--share-if=ipc:!has-wayland` instead of `--share=ipc`"
+                    + " if `--share=ipc` is used for X11 only"
+                )
+
+        if "fallback-share-ipc-if-not-wayland" in present_cond_perm_idents:
+            if "x11" in finish_args["socket"]:
+                self.errors.add("finish-args-share-ipc-conditional-with-x11")
+                self.info.add(
+                    "finish-args-share-ipc-conditional-with-x11:"
+                    + " Remove the conditional and use `--share=ipc`,"
+                    + " or switch to fallback-x11."
+                )
+            elif "fallback-x11" not in finish_args["socket"]:
+                self.errors.add("finish-args-share-ipc-conditional-without-x11-fallback")
+                self.info.add(
+                    "finish-args-share-ipc-conditional-without-x11-fallback:"
+                    + " Add `--socket=fallback-x11` with the IPC conditional"
+                )
 
         if (
             "fallback-dev-input-to-dev-all" in present_cond_perm_idents
@@ -73,7 +104,10 @@ class FinishArgsCheck(Check):
 
         if (
             "x11" in finish_args["socket"] or "fallback-x11" in finish_args["socket"]
-        ) and "ipc" not in finish_args["share"]:
+        ) and (
+            "fallback-share-ipc-if-not-wayland" not in present_cond_perm_idents
+            and "ipc" not in finish_args["share"]
+        ):
             self.errors.add("finish-args-x11-without-ipc")
 
         if "fallback-x11" in finish_args["socket"] and "wayland" not in finish_args["socket"]:
@@ -83,8 +117,10 @@ class FinishArgsCheck(Check):
                 + " but no wayland socket"
             )
 
-        if "wayland" in finish_args["socket"] and (
-            "x11" not in finish_args["socket"] and "fallback-x11" not in finish_args["socket"]
+        if (
+            "wayland" in finish_args["socket"]
+            and "x11" not in finish_args["socket"]
+            and "fallback-x11" not in finish_args["socket"]
         ):
             self.warnings.add("finish-args-only-wayland")
             self.info.add(
