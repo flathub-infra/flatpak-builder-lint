@@ -1,0 +1,3190 @@
+{
+    "io.tether.QVAC.Workbench": {
+        "*": {
+            "flathub-json-automerge-enabled": "Peer-to-peer application requiring timely client updates for compatibility."
+        }
+    },
+    "app.lith.Lith": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "app.organicmaps.desktop": {
+        "*": {
+            "appid-ends-with-lowercase-desktop": "app-id predates this linter rule"
+        }
+    },
+    "br.app.pw3270.terminal": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "br.gov.fazenda.receita.gcap2026": {
+        "stable": {
+            "appid-url-not-reachable": "The linter tries to query fazenda.gov.br url while the available one is receita.fazenda.gov.br.",
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "br.gov.fazenda.receita.irpf2026": {
+        "stable": {
+            "appid-url-not-reachable": "The linter tries to query fazenda.gov.br url while the available one is receita.fazenda.gov.br."
+        }
+    },
+    "cc.arduino.arduinoide": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "ch.tlaun.TL": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "chat.delta.desktop": {
+        "*": {
+            "appid-ends-with-lowercase-desktop": "app-id predates this linter rule"
+        }
+    },
+    "cn.eeo.ClassIn": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Allow merging of autobot PRs to keep ClassIn updated (uses extra-data with external link)"
+        }
+    },
+    "com.adilhanney.ricochlime": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.adilhanney.saber": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.adilhanney.super_nonogram": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.anydesk.Anydesk": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.apifox.Apifox": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Extra-data app with unversioned source link"
+        }
+    },
+    "com.atlauncher.ATLauncher": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.bitwarden.desktop": {
+        "stable": {
+            "appid-ends-with-lowercase-desktop": "app-id predates this linter rule"
+        }
+    },
+    "com.bixense.PasswordCalculator": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.borgbase.Vorta": {
+        "stable": {
+            "finish-args-freedesktop-dbus-talk-name": "Predates the linter rule"
+        }
+    },
+    "com.brave.Browser": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.cassidyjames.butler": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.cassidyjames.plausible": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.chatterino.chatterino": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.diffingo.fwbackups": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.discordapp.Discord": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.discordapp.DiscordCanary": {
+        "beta": {
+            "flathub-json-automerge-enabled": "Predates the linter rule, outdated clients are forced to update"
+        }
+    },
+    "com.doycho.euterpe.gtk": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.dropbox.Client": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.fightcade.Fightcade": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule, outdated clients cannot function"
+        },
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.flashforge.FlashPrint": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.frac_tion.teleport": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.getpostman.Postman": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.github.ADBeveridge.Raider": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.Alcaro.Flips": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.AlizaMedicalImaging.AlizaMS": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.AmatCoder.mednaffe": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.Anuken.Mindustry": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.Bleuzen.FFaudioConverter": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.Darazaki.Spedread": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.Flacon": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.IsmaelMartinez.teams_for_linux": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.KRTirtho.Spotube": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.LongSoft.UEFITool": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.Matoking.protontricks": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.Murmele.Gittyup": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.PintaProject.Pinta": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.PopoutApps.popout3d": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.Rosalie241.RMG": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.Xenoveritas.abuse": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github._0negal.Viper": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github._4lex4.ScanTailor-Advanced": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.afrantzis.Bless": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.aharotias2.parapara": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.ahrm.sioyek": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.alainm23.byte": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.appadeia.Taigo": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github.arminstraub.krop": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.arshubham.cipher": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.arshubham.gitignore": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.artemanufrij.playmymusic": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.artemanufrij.playmyvideos": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.artemanufrij.regextester": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.avojak.paint-spill": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.avojak.warble": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.babluboy.bookworm": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.bcedu.valasimplehttpserver": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.birros.WebArchives": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github.buddhi1980.mandelbulber2": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.bvschaik.julius": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.calo001.luna": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.childishgiant.mixer": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.christianrauch.Jahresarbeit-2003": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.corna.Vivado": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.cubitect.cubiomes-viewer": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.d4nj1.tlpui": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.dahenson.agenda": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.dail8859.NotepadNext": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.dariasteam.cowsrevenge": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github.debauchee.barrier": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.devalien.workspaces": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.dimkr.gplaces": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.donadigo.appeditor": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.dynobo.normcap": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.edenalencar.identifications": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.emmanueltouzery.cigale": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.emmanueltouzery.projectpad": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.fabiocolacio.marker": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github.finefindus.eyedropper": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.flxzt.rnote": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.fontmatrix.Fontmatrix": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.gabutakut.gabutdm": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.geigi.cozy": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.gijsgoudzwaard.image-optimizer": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.git_cola.git-cola": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.gmg137.netease-cloud-music-gtk": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.gpuvis.Gpuvis": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.gyunaev.spivak": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.hluk.copyq": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github.hopsan.Hopsan": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.horaciodrs.tradesim": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.hugolabe.Wike": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.huluti.Coulr": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.huluti.Curtail": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.ilai_deutel.kibi": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.iortcw.iortcw": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.iwalton3.jellyfin-mpv-shim": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.jeromerobert.pdfarranger": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "external-gitmodule-url-found": "Predates the linter rule"
+        }
+    },
+    "com.github.jkotra.eovpn": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.jkotra.unlockr": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.jmlich.geotagging": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.jms55.Sandbox": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.johnfactotum.Foliate": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.johnfactotum.QuickLookup": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.joseexposito.touche": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "finish-args-full-home-config-access": "Predates the linter rule"
+        }
+    },
+    "com.github.junrrein.PDFSlicer": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.juzzlin.DustRacing2D": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.k4zmu2a.spacecadetpinball": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.kalibari.audok": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.keriew.augustus": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.kmwallio.thiefmd": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.lachhebo.Gabtag": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.libresprite.LibreSprite": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.louis77.tuner": {
+        "beta": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.lxgr_linux.pokete": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.makhber.Makhber": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.maoschanz.DynamicWallpaperEditor": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github.maoschanz.drawing": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.marhkb.Pods": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.github.marktext.marktext": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.mgropp.PdfJumbler": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.mikacousin.olc": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github.mtkennerly.ludusavi": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.muriloventuroso.easyssh": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.muriloventuroso.givemelyrics": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "finish-args-freedesktop-dbus-talk-name": "Predates the linter rule"
+        }
+    },
+    "com.github.muriloventuroso.pdftricks": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.naaando.lyrics": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.neithern.g4music": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.nihui.waifu2x-ncnn-vulkan": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.nrittsti.NTag": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.ojubaorg.Othman": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.opentyrian.OpenTyrian": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.optyfr.JRomManager": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.paolostivanin.OTPClient": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github.petebuffon.yafc": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.phase1geo.minder": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.github.philip_scott.spice-up": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.polymeilex.neothesia": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.powertab.powertabeditor": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.qarmin.czkawka": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.qarmin.szyszka": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.rafostar.Clapper": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "runtime-is-eol-org.gnome.Platform-47": "Runtime 51 update reverted in flathub/com.github.rafostar.Clapper#91; upstream is not ready to move off 47"
+        }
+    },
+    "com.github.raibtoffoletto.litteris": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.rajsolai.textsnatcher": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.ransome1.sleek": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.reds.LogisimEvolution": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.reduz.ChibiTracker": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.rkoesters.xkcd-gtk": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.robertsanseries.ciano": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.rogercrocker.badabib": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.ryanakca.slingshot": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.ryonakano.konbucase": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.ryonakano.pinit": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.ryonakano.reco": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.sakya.corechess": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.scrivanolabs.scrivano": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.sdv43.whaler": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.shonumi.gbe-plus": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.sixpounder.GameOfLife": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.skylot.jadx": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.subhadeepjasu.pebbles": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.taiko2k.avvie": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.taiko2k.tauonmb": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.tchx84.Flatseal": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.tenderowl.frog": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.tenderowl.norka": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.themix_project.Oomox": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "finish-args-incorrect-theme-folder-permission": "Theme designer"
+        }
+    },
+    "com.github.tmewett.BrogueCE": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.unrud.RemoteTouchpad": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.unrud.VideoDownloader": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.unrud.djpdf": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.utsushi.Utsushi": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.varnholt.dynablaster_revenge": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.vikdevelop.photopea_app": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.vikdevelop.timer": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.vkohaupt.vokoscreenNG": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.vladimiry.ElectronMail": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.weclaw1.ImageRoll": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.wwmm.easyeffects": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github.wwmm.pulseeffects": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.github.wwmm.pulseeffects.plugin.lsp-plugins": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.github.xournalpp.xournalpp": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.yucefsourani.albasheer-electronic-quran-browser": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.z.Cumulonimbus": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.zadam.trilium": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.zocker_160.SyncThingy": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.github.ztefn.haguichi": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.gitlab.ColinDuquesnoy.MellowPlayer": {
+        "*": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.gitlab.adnan338.Invoicer": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.gitlab.adnan338.Nixwriter": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.gitlab.azymohliad.Qwertone": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.gitlab.bitseater.meteo": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.gitlab.coringao.JAG": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.gitlab.coringao.cavestory-nx": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.gitlab.cutecom.cutecom": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.gitlab.guillermop.MasterKey": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.gitlab.j0chn.nextcloud_password_client": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule",
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.gitlab.tipp10.tipp10": {
+        "stable": {
+            "appid-uses-code-hosting-domain": "app-id predates this linter rule"
+        }
+    },
+    "com.google.ChromeDev": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule",
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.icons8.Lunacy": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        },
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.inochi2d.inochi-creator": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.jagex.RuneScape": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule",
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.jetbrains.CLion": {
+        "stable": {
+            "external-gitmodule-url-found": "Predates the linter rule",
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.jetbrains.PhpStorm": {
+        "stable": {
+            "external-gitmodule-url-found": "Predates the linter rule",
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.jetbrains.PyCharm-Professional": {
+        "stable": {
+            "finish-args-arbitrary-dbus-access": "IDEs tend to require direct dbus access",
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.jgraph.drawio.desktop": {
+        "stable": {
+            "appid-ends-with-lowercase-desktop": "app-id predates this linter rule"
+        }
+    },
+    "com.leinardi.gst": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.leinardi.gx52": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.lunarclient.LunarClient": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule",
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.microsoft.Edge": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        },
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.obsproject.Studio": {
+        "*": {
+            "external-gitmodule-url-found": "Flatpak are published by upstream from their own repo"
+        }
+    },
+    "com.oyajun.ColorCode": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.ozmartians.VidCutter": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.prusa3d.PrusaSlicer": {
+        "*": {
+            "finish-args-freedesktop-dbus-talk-name": "Predates the linter rule"
+        }
+    },
+    "com.redis.RedisInsight": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.steamgriddb.SGDBoop": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.steamgriddb.steam-rom-manager": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.tominlab.wonderpen": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "com.ultimaker.cura": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.usebottles.bottles": {
+        "*": {
+            "module-vmtouch-checker-tracks-commits": "Module is unmaintained for 2 years"
+        }
+    },
+    "com.valvesoftware.Steam": {
+        "*": {
+            "module-platform-bootstrap-source-dir-not-allowed": "Predates the linter rule",
+            "module-steam_wrapper-source-dir-not-allowed": "Predates the linter rule"
+        },
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule",
+            "finish-args-host-root-ro-filesystem-access": "Steam's containerised client validates library folders against /run/host/root, which needs the host root exposed read-only"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule",
+            "finish-args-host-root-ro-filesystem-access": "Steam's containerised client validates library folders against /run/host/root, which needs the host root exposed read-only"
+        }
+    },
+    "com.valvesoftware.Steam.CompatibilityTool.Proton-GE": {
+        "*": {
+            "manifest-file-is-symlink": "Predates the linter rule"
+        },
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.zquestclassic.ZQuest": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "de.philippun1.Snoop": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "dev.geopjr.Turntable": {
+        "stable": {
+            "finish-args-freedesktop-dbus-talk-name": "Required to gather and update the list of all available MPRIS clients",
+            "finish-args-full-home-cache-access": "Required to read the local MPRIS artUrl files from some MPRIS clients"
+        }
+    },
+    "dev.jamiethalacker.window_painter": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "dev.overlayed.Overlayed": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Allow merging of autobot PRs to keep webkitgtk updated"
+        }
+    },
+    "dev.schlaubi.Tonbrett": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "dev.serebit.Waycheck": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "dev.skynomads.Seabird": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "dev.storyapps.starc": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule",
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "es.gob.afirma": {
+        "stable": {
+            "appid-url-not-reachable": "The app ID es.gob.afirma is used by upstream and cannot be changed. It follows the reverse-DNS convention for gob.es, a domain owned and operated by the Spanish Government, however the specific subdomain afirma.gob.es does not exist. The official upstream is published by the Spanish Government at https://firmaelectronica.gob.es/ciudadanos/descargas."
+        }
+    },
+    "eu.quelltext.open_chakra_toning": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "eu.vcmi.VCMI": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "fi.skyjake.Lagrange": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "im.fluffychat.Fluffychat": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "info.olasagasti.revelation": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "info.portfolio_performance.PortfolioPerformance": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "io.enpass.Enpass": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "io.exodus.Exodus": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.OpenToonz": {
+        "*": {
+            "appid-code-hosting-too-few-components": "app-id predates this linter rule"
+        }
+    },
+    "io.github.Pithos": {
+        "stable": {
+            "appid-code-hosting-too-few-components": "app-id predates this linter rule"
+        }
+    },
+    "io.github.Qalculate": {
+        "stable": {
+            "appid-code-hosting-too-few-components": "the app predates this linter rule"
+        }
+    },
+    "io.github.Soundux": {
+        "stable": {
+            "appid-code-hosting-too-few-components": "app-id predates this linter rule",
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "io.github.TransmissionRemoteGtk": {
+        "stable": {
+            "appid-code-hosting-too-few-components": "app-id predates this linter rule"
+        }
+    },
+    "io.github.amit9838.mousam": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.arijanj.Mimic": {
+        "stable": {
+            "finish-args-arbitrary-xdg-config-create-access": "Writing mimeapps.list if it doesn't exist"
+        }
+    },
+    "io.github.dida_code.OpstaKultura": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.diegopvlk.Dosage": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.dosbox-staging": {
+        "stable": {
+            "appid-code-hosting-too-few-components": "app-id predates this linter rule"
+        }
+    },
+    "io.github.erkin.ponysay": {
+        "stable": {
+            "finish-args-not-defined": "Terminal only, predates the linter"
+        }
+    },
+    "io.github.ezQuake": {
+        "stable": {
+            "appid-code-hosting-too-few-components": "the app predates this linter rule"
+        }
+    },
+    "io.github.flattool.Warehouse": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.forkgram.tdesktop": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Telegram enforces client version cutoffs; stale builds lose server connectivity",
+            "module-qt-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag",
+            "module-tde2e-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag",
+            "module-tdesktop_rust-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag",
+            "module-tg_owt-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag"
+        }
+    },
+    "io.github.gopher64.gopher64": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "io.github.ihhub.Fheroes2": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "io.github.kotatogram": {
+        "*": {
+            "appid-code-hosting-too-few-components": "the app predates this linter rule",
+            "flathub-json-automerge-enabled": "Predates the linter rule",
+            "module-qt-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag",
+            "module-tde2e-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag",
+            "module-tdesktop_rust-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag",
+            "module-tg_owt-checker-tracks-commits": "Manually updated, grandfathered"
+        }
+    },
+    "io.github.kukuruzka165.materialgram": {
+        "stable": {
+            "external-gitmodule-url-found": "Predates the linter rule",
+            "flathub-json-automerge-enabled": "Predates the linter rule",
+            "module-tg_owt-checker-tracks-commits": "Manually updated, grandfathered"
+        }
+    },
+    "io.github.limads.Queries": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.martinrotter.textosaurus": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.mki1967.mki3dgame": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.nate_xyz.Chromatic": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.nate_xyz.Conjure": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.nearinfinitybrowser.nearinfinity": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "io.github.nokse22.inspector": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.nokse22.teleprompter": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.nyre221.kiview": {
+        "stable": {
+            "finish-args-wildcard-kde-talk-name": "Required to send commands to the active dolphin window."
+        }
+    },
+    "io.github.orontee.Argos": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.pantheon_tweaks.pantheon-tweaks": {
+        "stable": {
+            "finish-args-legacy-icon-folder-permission": "DE tweak app"
+        }
+    },
+    "io.github.piotrek_k._2dTaskBoard": {
+        "*": {
+            "appid-url-not-reachable": "Repo is 2dTaskBoard but appstream expects leading underscore, manually verified"
+        }
+    },
+    "io.github.qnapi": {
+        "stable": {
+            "appid-code-hosting-too-few-components": "app-id predates this linter rule"
+        }
+    },
+    "io.github.quodlibet.ExFalso": {
+        "stable": {
+            "finish-args-plasmashell-talk-name": "Predates the linter rule"
+        }
+    },
+    "io.github.quodlibet.QuodLibet": {
+        "stable": {
+            "finish-args-plasmashell-talk-name": "Predates the linter rule"
+        }
+    },
+    "io.github.qwersyk.Newelle": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.rinigus.OSMScoutServer": {
+        "stable": {
+            "finish-args-freedesktop-dbus-talk-name": "Predates the linter rule"
+        }
+    },
+    "io.github.sharkwouter.Minigalaxy": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "io.github.thiefmd.themegenerator": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.github.ungoogled_software.ungoogled_chromium": {
+        "stable": {
+            "module-chromium-source-dir-not-allowed": "Predates the linter rule"
+        }
+    },
+    "io.github.unrud.RecentFilter": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule",
+            "finish-args-arbitrary-xdg-data-rw-access": "Requires full access to xdg-data/recently-used.xbel"
+        }
+    },
+    "io.github.vikdevelop.SaveDesktop": {
+        "*": {
+            "finish-args-full-home-config-access": "Predates the linter rule",
+            "finish-args-full-home-local-share-access": "Predates the linter rule",
+            "finish-args-incorrect-theme-folder-permission": "Specifically meant to save desktop settings",
+            "finish-args-legacy-font-folder-permission": "Specifically meant to save desktop settings",
+            "finish-args-legacy-icon-folder-permission": "Specifically meant to save desktop settings"
+        }
+    },
+    "io.github.waylyrics.Waylyrics": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "io.github.wiiznokes.fan-control": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "io.github.xiaoyifang.goldendict_ng": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "io.gitlab.Goodvibes": {
+        "stable": {
+            "appid-code-hosting-too-few-components": "the app predates this linter rule"
+        }
+    },
+    "io.gitlab.celleron56.libretile": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.gitlab.librewolf-community": {
+        "stable": {
+            "appid-code-hosting-too-few-components": "the app predates this linter rule"
+        }
+    },
+    "io.itch.amcsquad.amcsquad": {
+        "stable": {
+            "module-amc-data-checker-tracks-commits": "Uses tag"
+        }
+    },
+    "io.liri.Calculator": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.mpv.Mpv": {
+        "stable": {
+            "module-luajit-checker-tracks-commits": "Tracks stable branch commits, doesn't have releases",
+            "module-x264-checker-tracks-commits": "Tracks stable branch commits, doesn't have releases"
+        }
+    },
+    "io.otsaloma.gaupol": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.otsaloma.nfoview": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "io.qt.qdbusviewer": {
+        "stable": {
+            "finish-args-arbitrary-dbus-access": "the app requires direct dbus access"
+        }
+    },
+    "io.wavebox.Wavebox": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "it.belloworld.mercurygram": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Telegram enforces client version cutoffs; stale builds lose server connectivity",
+            "module-qt-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag",
+            "module-tde2e-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag",
+            "module-tg_owt-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag"
+        }
+    },
+    "life.bolls.bolls": {
+        "stable": {
+            "finish-args-full-home-config-access": "Predates the linter rule"
+        }
+    },
+    "md.obsidian.Obsidian": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "me.sanchezrodriguez.passes": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "moe.tundra.Tundra": {
+        "stable": {
+            "finish-args-freedesktop-dbus-talk-name": "Predates the linter rule"
+        }
+    },
+    "net.codelogistics.webapps": {
+        "stable": {
+            "finish-args-arbitrary-xdg-data-rw-access": "The app creates and removes desktop files in ~/.local/share/applications."
+        }
+    },
+    "net.danigm.loop": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "net.imaginaryinfinity.Squiid": {
+        "stable": {
+            "finish-args-not-defined": "Is a command line application"
+        }
+    },
+    "net.lockbook.Lockbook": {
+        "stable": {
+            "flathub-json-automerge-enabled": "QA is performed upstream prior to a GH release automation."
+        }
+    },
+    "net.lugsole.bible_gui": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "net.lutris.Lutris": {
+        "*": {
+            "module-lutris_wrapper-source-dir-not-allowed": "Predates the linter rule"
+        }
+    },
+    "net.rpcs3.RPCS3": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Grandfather in on condition of weekly update workflow. Without automerge builds fail as branch moves to another SHA",
+            "module-rpcs3-source-git-branch": "Needed for custom updater to update once a day per upstream recommendation."
+        }
+    },
+    "net.sourceforge.Teo": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "net.sourceforge.electrip.Electrip": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "net.werwolv.ImHex": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "network.loki.Session": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.DolphinEmu.dolphin-emu": {
+        "*": {
+            "module-dolphin-emu-checker-tracks-commits": "Uses beta channel"
+        }
+    },
+    "org._2009scape.Launcher": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.adishatz.syncpasswd": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.apache.netbeans": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.chrisoft.qmidiplayer": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.chromium.Chromium": {
+        "*": {
+            "module-chromium-source-dir-not-allowed": "Predates the linter rule"
+        }
+    },
+    "org.codeblocks.codeblocks": {
+        "*": {
+            "finish-args-arbitrary-dbus-access": "IDEs tend to require direct dbus access"
+        }
+    },
+    "org.davmail.DavMail": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.dpsoftware.FireflyLuciferin": {
+        "stable": {
+            "finish-args-systemd-filesystem-access": "Create luciferin_flatpak.service in the user systemd directory when missing, so users can manage Firefly Luciferin as a user service in headless mode."
+        }
+    },
+    "org.easyrpg.player": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.eclipse.Java": {
+        "stable": {
+            "finish-args-arbitrary-dbus-access": "IDEs tend to require direct dbus access"
+        }
+    },
+    "org.fcitx.Fcitx5": {
+        "stable": {
+            "finish-args-arbitrary-dbus-access": "IDEs tend to require direct dbus access",
+            "desktop-file-is-nodisplay": "Input method doesn't need to show in menu"
+        }
+    },
+    "org.fedoraproject.MediaWriter": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.flathub.exceptions": {
+        "*": {
+            "appid-filename-mismatch": "required as I like pies",
+            "flathub-json-deprecated-i386-arch-included": "this would be a warning but is also skipped",
+            "toplevel-no-command": "another nonsensical reason"
+        }
+    },
+    "org.flathub.exceptions_wildcard": {
+        "*": {
+            "*": "ignore all errors and warnings"
+        }
+    },
+    "org.flathub.flatpak-external-data-checker": {
+        "stable": {
+            "*": "used by flathub infra"
+        }
+    },
+    "org.flatpak.Builder": {
+        "stable": {
+            "*": "used by flathub infra"
+        }
+    },
+    "org.flatpak.Builder.BaseApp": {
+        "stable": {
+            "*": "used by flathub infra"
+        }
+    },
+    "org.freedesktop.Bustle": {
+        "stable": {
+            "finish-args-arbitrary-dbus-access": "the app requires direct dbus access"
+        }
+    },
+    "org.freedesktop.LinuxAudio.BaseExtension": {
+        "stable": {
+            "appstream-metainfo-missing": "This provides an extension point only",
+            "appstream-missing-appinfo-file": "This provides an extension point only",
+            "finish-args-not-defined": "This provides an extension point only",
+            "toplevel-no-command": "This provides an extension point only"
+        }
+    },
+    "org.freedesktop.Sdk.Extension.dmd": {
+        "stable": {
+            "module-dmd-checker-tracks-commits": "Uses tag, grandfathered"
+        }
+    },
+    "org.freedesktop.Sdk.Extension.golang": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.freedesktop.Sdk.Extension.rust-stable": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.freefilesync.FreeFileSync": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gahshomar.Gahshomar": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.geogebra.GeoGebra": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "org.gnome.Boxes": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.Boxes.Extension.OsinfoDb": {
+        "stable": {
+            "module-osinfo-db-checker-tracks-commits": "Uses tag, grandfathered"
+        }
+    },
+    "org.gnome.Builder": {
+        "*": {
+            "finish-args-arbitrary-dbus-access": "IDEs tend to require direct dbus access"
+        }
+    },
+    "org.gnome.ColorViewer": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.Evolution": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.Geary": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.NetworkDisplays": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.OCRFeeder": {
+        "stable": {
+            "finish-args-freedesktop-dbus-system-talk-name": "Predates the linter rule",
+            "finish-args-freedesktop-dbus-talk-name": "Predates the linter rule"
+        }
+    },
+    "org.gnome.OfficeRunner": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.Polari": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.PowerStats": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.Recipes": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.Rhythmbox3": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.SoundJuicer": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.SoundRecorder": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.Totem": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.dspy": {
+        "stable": {
+            "finish-args-arbitrary-dbus-access": "the app requires direct dbus access"
+        }
+    },
+    "org.gnome.gedit": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.gitlab.bazylevnik0.Convolution": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.gnome.gitlab.johannesjh.favagtk": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.godotengine.Godot": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.indii.mendingwall": {
+        "stable": {
+            "finish-args-arbitrary-xdg-config-rw-access": "save and restore desktop environment theme configuration stored in configuration files"
+        }
+    },
+    "org.kde.SymbolEditor": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.ark": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.artikulate": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.atlantik": {
+        "*": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.blinken": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule",
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.bomber": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.bovo": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.cantor": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.digikam": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.dolphin": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.elisa": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.falkon": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.filelight": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.ghostwriter": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.granatier": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.gwenview": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.isoimagewriter": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.juk": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kaffeine": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kalzium": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kanagram": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kapman": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kate": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.katomic": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kbibtex": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kblackbox": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kblocks": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kbounce": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kbreakout": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kbruch": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kcachegrind": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kcalc": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kcolorchooser": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kdenlive": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kdevelop": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kdiamond": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kdiff3": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kfourinline": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kgeography": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kgoldrunner": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kgraphviewer": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.khangman": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule",
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kig": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kigo": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.killbots": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kimagemapeditor": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kiriki": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kiten": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kjumpingcube": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.klettres": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.klickety": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.klines": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kmahjongg": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kmines": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kmplot": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kmymoney": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.knavalbattle": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.knetwalk": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.knights": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.koko": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kolf": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kollision": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kolourpaint": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kommit": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kompare": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kongress": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.konquest": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.konsole": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.konversation": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kpat": {
+        "*": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.krdc": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kreversi": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kruler": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.krusader": {
+        "beta": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kshisen": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.ksirk": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.ksnakeduel": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.ksquares": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kstars": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.ksudoku": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kteatime": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.ktorrent": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.ktouch": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.ktuberling": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kturtle": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kubrick": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.kwordquiz": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kwrite": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.kxstitch": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.lskat": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.marble": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.minuet": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.okteta": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule",
+            "appstream-missing-developer-name": "grandfathered due to unannounced linter changes"
+        }
+    },
+    "org.kde.okular": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.palapeli": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.parley": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.peruse": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.picmi": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Enabled as this is a game with low risk and low impact for breakage with new updates"
+        }
+    },
+    "org.kde.pix": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.rocs": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.skanlite": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.skanpage": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.spectacle": {
+        "beta": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule",
+            "finish-args-plasmashell-talk-name": "Predates the linter rule"
+        }
+    },
+    "org.kde.tellico": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.umbrello": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.vvave": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kde.yakuake": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule",
+            "finish-args-plasmashell-talk-name": "Predates the linter rule"
+        }
+    },
+    "org.keepassxc.KeePassXC": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kekikakademi.eFatura": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.kiwix.desktop": {
+        "stable": {
+            "appid-ends-with-lowercase-desktop": "app-id predates this linter rule"
+        }
+    },
+    "org.librepcb.LibrePCB": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.mapeditor.Tiled": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.naev.Naev": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.nickvision.cavalier": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.otfried.Ipe": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.pegasus_frontend.Pegasus": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.prismlauncher.PrismLauncher": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.processing.processingide": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.purei.Play": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.qbittorrent.qBittorrent": {
+        "*": {
+            "module-libtorrent-checker-tracks-commits": "Tracks stable, low maintenace branch commits"
+        }
+    },
+    "org.qgis.qgis": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.qownnotes.QOwnNotes": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Verified application"
+        }
+    },
+    "org.radare.iaito": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.remmina.Remmina": {
+        "*": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.syntalos.syntalos": {
+        "stable": {
+            "finish-args-arbitrary-dbus-access": "the app requires direct dbus access"
+        }
+    },
+    "org.tabos.maxcontrol": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.tabos.saldo": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.telegram.desktop": {
+        "*": {
+            "appid-ends-with-lowercase-desktop": "app-id predates this linter rule",
+            "flathub-json-automerge-enabled": "Predates the linter rule",
+            "module-qt-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag",
+            "module-tde2e-checker-tracks-commits": "Manually updated",
+            "module-tdesktop_rust-checker-tracks-commits": "Manually updated via upstream deps file fetched from app's tag",
+            "module-tg_owt-checker-tracks-commits": "Manually updated, grandfathered"
+        }
+    },
+    "org.thonny.Thonny": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule",
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.vim.Vim": {
+        "*": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "org.wezfurlong.wezterm": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "org.winehq.Wine": {
+        "stable": {
+            "toplevel-unnecessary-branch": "Wine uses a custom branch following runtime branch for historical reasons"
+        }
+    },
+    "org.xfce.ristretto": {
+        "stable": {
+            "finish-args-arbitrary-dbus-access": "https://github.com/flathub/flathub/issues/2770"
+        }
+    },
+    "page.codeberg.Imaginer.Imaginer": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "page.codeberg.JakobDev.jdDBusDebugger": {
+        "stable": {
+            "finish-args-arbitrary-dbus-access": "It's a D-Bus Debugger"
+        }
+    },
+    "page.codeberg.libre_menu_editor.LibreMenuEditor": {
+        "stable": {
+            "finish-args-arbitrary-xdg-config-create-access": "for reading and updating mimetypes in xdg-config/mimeapps.list, and creating file if not exist"
+        }
+    },
+    "rocks.koreader.KOReader": {
+        "stable": {
+            "flathub-json-automerge-enabled": "Predates the linter rule"
+        }
+    },
+    "se.emijoh.mpw": {
+        "stable": {
+            "finish-args-not-defined": "It is a command line package"
+        }
+    },
+    "surf.deckr.deckr": {
+        "stable": {
+            "appid-url-not-reachable": "Request is returning 403, https://github.com/flathub/flathub/pull/5529#issuecomment-2325455509"
+        }
+    },
+    "uk.org.greenend.chiark.sgtatham.putty": {
+        "stable": {
+            "appid-too-many-components-for-app": "Predates the linter rule"
+        }
+    },
+    "uk.org.greenend.chiark.sgtatham.puzzles": {
+        "*": {
+            "appid-too-many-components-for-app": "Predates the linter rule"
+        }
+    },
+    "work.openpaper.Paperwork": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "xyz.slothlife.Jogger": {
+        "stable": {
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+        }
+    },
+    "com.chirpmyradio.chirp": {
+        "stable": {
+            "appid-url-not-reachable": "Required due to project website blocking bots using Cloudflare"
+        }
+    },
+    "app.curocalc.calculator": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "app.getspace.Space": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "app.paperjungle.paperjungle": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "at.vintagestory.VintageStory": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "br.gov.fazenda.receita.gcap2024": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "br.gov.fazenda.receita.gcap2025": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "chat.moin.moin": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "club.zbridge.zbridge": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.agatanawrot.karambola": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.airtame.Client": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.almaarijstudios.pxjr": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.almaarijstudios.pxjrprof": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.aloxbook.AloxBook": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.ampl.ide": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.axosoft.GitKraken": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.basemark.BasemarkGPU": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.bitwig.BitwigStudio": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.carpeludum.KegaFusion": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.endlessnetwork.MidnightmareTeddy": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.endlessnetwork.dragonsapprentice": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.endlessnetwork.fablemaker": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.endlessnetwork.frogsquash": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.endlessnetwork.missilemath": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.endlessnetwork.passage": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.endlessnetwork.tankwarriors": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.endlessnetwork.whitehouse": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.epicgames.ut2004": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.epicgames.ut99": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.gamestarmechanic.gamestarmechanic": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.gesturedevelop.AirSQLiteManager": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.gitfiend.GitFiend": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.google.AndroidStudio": {
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.google.Chrome": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.google.EarthPro": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.hamrick.VueScan": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.jetbrains.IntelliJ-IDEA-Ultimate": {
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.jetbrains.RustRover": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.jiosphere.JioSphere": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.ktechpit.torrhunt": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.ktechpit.wonderwall": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.lumarcgames.miniball": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.makemkv.MakeMKV": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.maxint.maxint": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.mojang.Minecraft": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.nomachine.nxplayer": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.opera.Opera": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.parsecgaming.parsec": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.poweriso.PowerISO": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.pragmar.interrobot": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.recisio.karafun-premium": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.richwhitehouse.BigPEmu": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.seal_one.SealOne": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.seventhstring.Transcribe": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.slack.Slack": {
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.squidservers.SquidServers": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.syntevo.SmartSynchronize": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.tdameritrade.ThinkOrSwim": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.teamspeak.TeamSpeak": {
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.ulaa.Ulaa": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.unity.UnityHub": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.usebruno.Bruno": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.valvesoftware.SteamLink": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.vivaldi.Vivaldi": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.wireframesketcher.WireframeSketcher": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.writerduet.writersolo": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.xnview.XnConvert": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.xnview.XnRetro": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.xnview.XnSketch": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "com.zoho.Notebook": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "de.easyroam.easyroam": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "de.fabrik19.mos-Launcher": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "de.flose.Kochbuch": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "de.thejackimonster.ChuckleExpress": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "fm.cancel.Ripcord": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "fr.free.hxc2001.HxCFloppyEmulator.Extension.capslib": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "games.zetsubou.AnAdventurersGallantry": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "games.zetsubou.HumanityMustPerish": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "games.zetsubou.MaxMassacre": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "games.zetsubou.SablesGrimoireDemo": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "games.zetsubou.WanderNoMore": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "gg.minion.Minion": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "io.blockloader.BlockLoader": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "io.conduktor.Conduktor": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "io.github.masterbillwoo.RiseOfThePenguinsGB": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "io.greenfire.Greenery": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "io.itch.doctorm64.skippybot": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "io.kapsa.drive": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "net.audiorelay.AudioRelay": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "net.blix.BlueMail": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "net.code_industry.MasterPDFEditor": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "net.labymod.LabyMod": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "net.xmind.XMind": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "nl.lostboys.rollemup": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "org.ecosia.Browser": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "org.freedownloadmanager.Manager": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "org.jdownloader.JDownloader": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "org.mersenne.mprime": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "org.videolan.VLC.Plugin.makemkv": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "studio.assetmanager.ams": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "tr.gov.uyap.Editor": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "us.zoom.Zoom": {
+        "stable": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        },
+        "beta": {
+            "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    }
+}
