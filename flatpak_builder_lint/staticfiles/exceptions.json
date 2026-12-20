@@ -4,6 +4,11 @@
             "flathub-json-automerge-enabled": "Peer-to-peer application requiring timely client updates for compatibility."
         }
     },
+    "app.twintaillauncher.ttl": {
+        "*": {
+            "finish-args-contains-both-x11-and-wayland": "Application is a game launcher, some games demand x11 socket to show cutscenes while using only x11 socket breaks them on handhelds like steamdeck, sadly these games are running thru proton and wont fix this"
+        }
+    },
     "app.lith.Lith": {
         "*": {
             "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
