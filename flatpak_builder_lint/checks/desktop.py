@@ -1,12 +1,13 @@
 import errno
 import glob
 import os
+import posixpath
 import re
 import stat
 import subprocess
 import tempfile
 
-from gi.repository import GLib
+from gi.repository import Gio, GLib
 
 from .. import appstream, builddir, config, ostree
 from . import Check
@@ -60,6 +61,56 @@ def _list_beneath(root: str, relative: str) -> list[str]:
         os.close(fd)
 
 
+def _is_app_executable(files: Gio.File, path: str) -> bool:
+    for _ in range(40):
+        parts = posixpath.normpath(path).split("/")[1:]
+        if parts[0] != "app" or parts[1:2] == ["extra"]:
+            return True
+        node, info = files, None
+        for index, part in enumerate(parts[1:], 2):
+            node = node.get_child(part)
+            try:
+                info = node.query_info(
+                    "standard::type,standard::symlink-target,unix::mode",
+                    Gio.FileQueryInfoFlags.NOFOLLOW_SYMLINKS,
+                    None,
+                )
+            except GLib.Error:
+                return False
+            if (target := info.get_symlink_target()) is not None:
+                path = posixpath.join("/", *parts[: index - 1], target, *parts[index:])
+                break
+        else:
+            return (
+                info is not None
+                and info.get_file_type() == Gio.FileType.REGULAR
+                and bool(info.get_attribute_uint32("unix::mode") & 0o111)
+            )
+    return False
+
+
+def _exec_found(exect: str, files: Gio.File, search_path: str) -> bool:
+    try:
+        _, argv = GLib.shell_parse_argv(exect)
+    except GLib.Error:
+        return True
+    command = argv[0]
+    if "/" in command:
+        path = posixpath.normpath(command)
+        return path.startswith("/app/") and _is_app_executable(files, path)
+    return any(
+        _is_app_executable(files, f"{directory}/{command}")
+        for directory in search_path.split(":")
+        if directory == "/app" or directory.startswith("/app/")
+    )
+
+
+def _search_path(metadata_dir: str) -> str:
+    environment = builddir.parse_metadata(metadata_dir)["environment"]
+    path_env = environment.get("PATH") if isinstance(environment, dict) else None
+    return next(iter(path_env)) if path_env else "/app/bin:/usr/bin"
+
+
 class DesktopfileCheck(Check):
     def _read_desktop_file(self, root: str, name: str) -> bytes | None:
         try:
@@ -73,7 +124,7 @@ class DesktopfileCheck(Check):
                 )
             return None
 
-    def _validate(self, path: str, appid: str) -> None:
+    def _validate(self, path: str, appid: str, files: Gio.File, search_path: str) -> None:
         appstream_path = f"{path}/app-info/xmls/{appid}.xml.gz"
         icon_path = f"{path}/icons/hicolor"
         glob_path = f"{icon_path}/*/apps/*"
@@ -240,6 +291,12 @@ class DesktopfileCheck(Check):
             self.info.add(
                 f"desktop-file-exec-has-flatpak-run: Exec key: {exect}" + " uses flatpak run in it"
             )
+        elif exect and not _exec_found(exect, files, search_path):
+            self.errors.add("desktop-file-exec-not-found")
+            self.info.add(
+                f"desktop-file-exec-not-found: The command in Exec key: {exect}"
+                + " was not found as an executable file in /app"
+            )
 
         try:
             hidden = key_file.get_boolean("Desktop Entry", "Hidden")
@@ -314,7 +371,9 @@ class DesktopfileCheck(Check):
         if not (appid and ref_type) or ref_type == "runtime":
             return
 
-        self._validate(f"{path}/files/share", appid)
+        self._validate(
+            f"{path}/files/share", appid, Gio.File.new_for_path(f"{path}/files"), _search_path(path)
+        )
 
     def check_repo(self, path: str) -> None:
         self._populate_refs(path)
@@ -330,5 +389,7 @@ class DesktopfileCheck(Check):
                     ostree.extract_subpath(
                         path, ref, f"files/share/{subdir}", os.path.join(tmpdir, subdir), True
                     )
+                ostree.extract_subpath(path, ref, "/metadata", tmpdir)
+                _, root, _ = ostree.open_ostree_repo(path).read_commit(ref, None)
 
-                self._validate(tmpdir, appid)
+                self._validate(tmpdir, appid, root.get_child("files"), _search_path(tmpdir))

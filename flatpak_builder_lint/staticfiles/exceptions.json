@@ -1291,6 +1291,9 @@
     "im.fluffychat.Fluffychat": {
         "stable": {
             "flathub-json-automerge-enabled": "Predates the linter rule"
+        },
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
         }
     },
     "info.olasagasti.revelation": {
@@ -1867,7 +1870,8 @@
     },
     "org.gnome.Polari": {
         "*": {
-            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule"
+            "appstream-id-mismatch-flatpak-id": "appstream-cid predates this linter rule",
+            "desktop-file-exec-not-found": "Predates this linter rule"
         }
     },
     "org.gnome.PowerStats": {
@@ -3180,6 +3184,91 @@
         },
         "beta": {
             "appstream-proprietary-license-missing-url": "Predates this linter rule"
+        }
+    },
+    "ca.hamaluik.Timecop": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "com.enjoyingfoss.Parlera": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "com.enjoyingfoss.feeel": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "com.stremio.Service": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "io.frama.tractor.carburetor": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "io.github.arunsivaramanneo.GPUViewer": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "io.github.brainstormtrooper.facteur": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "io.github.lruzicka.Needly": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "io.github.meypod.al-quran": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "land.arcana.TarotCanvas": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "net.nymtech.NymVPN": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "org.gnome.Maps": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "org.gnome.Weather": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "org.tenacityaudio.Tenacity": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "org.wesnoth.Wesnoth": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "fr.rubet.rpn": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
+        }
+    },
+    "org.mfek.MFEKglif": {
+        "*": {
+            "desktop-file-exec-not-found": "Predates this linter rule"
         }
     }
 }

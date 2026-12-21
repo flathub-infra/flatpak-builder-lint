@@ -141,3 +141,47 @@ def test_malformed_primary_desktop_reports_validation_failure(
     check = check_desktop(desktop_build, check_type, tmp_path)
 
     assert "desktop-file-failed-validation" in check.errors
+
+
+@pytest.mark.parametrize(
+    ("exec_line", "entries", "path_env", "found"),
+    [
+        ("example %U", {"bin/example": 0o755}, None, True),
+        ("example", {}, None, False),
+        ("example", {"bin/example": 0o644}, None, False),
+        ("example", {"bin/example": "../lib/run", "lib/run": 0o755}, None, True),
+        ("example", {"bin/example": "/app/lib/missing"}, None, False),
+        ("example", {"bin/example": "/app/extra/example"}, None, True),
+        ("/app/lib/run", {"lib/run": 0o755}, None, True),
+        ("env FOO=1 example", {"bin/example": 0o755}, None, False),
+        ("/usr/bin/env FOO=1 example", {"bin/example": 0o755}, None, False),
+        ("java -jar x", {"jre/bin/java": 0o755}, "/app/jre/bin:/app/bin:/usr/bin", True),
+    ],
+)
+def test_exec_command_resolution(
+    desktop_build: Path,
+    tmp_path: Path,
+    check_type: str,
+    *,
+    exec_line: str,
+    entries: dict[str, int | str],
+    path_env: str | None,
+    found: bool,
+) -> None:
+    desktop = desktop_build / f"files/share/applications/{APPID}.desktop"
+    desktop.write_text(desktop.read_text().replace("Exec=example\n", f"Exec={exec_line}\n"))
+    if path_env:
+        metadata = desktop_build / "metadata"
+        metadata.write_text(metadata.read_text() + f"[Environment]\nPATH={path_env}\n")
+    for name, value in entries.items():
+        entry = desktop_build / "files" / name
+        entry.parent.mkdir(parents=True, exist_ok=True)
+        if isinstance(value, str):
+            entry.symlink_to(value)
+        else:
+            entry.write_text("")
+            entry.chmod(value)
+
+    check = check_desktop(desktop_build, check_type, tmp_path)
+
+    assert ("desktop-file-exec-not-found" in check.errors) is not found

@@ -303,6 +303,8 @@ def test_min_success_metadata(check_type: str, tmp_testdir: str) -> None:
             create_app_icon(testdir, "org.flathub.gui.png")
             create_catalogue_icon(testdir, "org.flathub.gui.png")
             create_file(os.path.join(testdir, "screenshots"), "org.flathub.gui-screenshot.png")
+            create_file(os.path.join(testdir, "files/bin"), "Example")
+            os.chmod(os.path.join(testdir, "files/bin/Example"), 0o700)
 
         ret = rc(testdir, check_type, tmp_testdir)
         assert "errors" not in ret
