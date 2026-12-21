@@ -112,6 +112,14 @@ def test_finish_args_new_metadata(check_type: str, tmp_testdir: str) -> None:
     assert "finish-args-no-required-flatpak" in set(ret["errors"])
 
 
+def test_finish_args_conditional_ipc(check_type: str, tmp_testdir: str) -> None:
+    ret = rc("tests/builddir/finish_args_conditional_ipc", check_type, tmp_testdir)
+    assert "finish-args-share-ipc-and-conditional" not in set(ret["errors"])
+    assert "finish-args-share-ipc-should-use-conditional-with-fallback-x11" not in set(
+        ret.get("warnings", [])
+    )
+
+
 def test_display_supported(check_type: str, tmp_testdir: str) -> None:
     absents = {"finish-args-fallback-x11-without-wayland"}
     ret = rc("tests/builddir/display-supported", check_type, tmp_testdir)
