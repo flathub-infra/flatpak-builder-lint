@@ -120,6 +120,11 @@ def test_finish_args_conditional_ipc(check_type: str, tmp_testdir: str) -> None:
     )
 
 
+def test_finish_args_share_ipc_fallback_x11(check_type: str, tmp_testdir: str) -> None:
+    ret = rc("tests/builddir/finish_args_share_ipc_fallback_x11", check_type, tmp_testdir)
+    assert "finish-args-share-ipc-should-use-conditional-with-fallback-x11" in set(ret["warnings"])
+
+
 def test_display_supported(check_type: str, tmp_testdir: str) -> None:
     absents = {"finish-args-fallback-x11-without-wayland"}
     ret = rc("tests/builddir/display-supported", check_type, tmp_testdir)

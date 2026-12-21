@@ -361,6 +361,50 @@ def test_manifest_redundant_device_all(devices: list[str], redundant: bool) -> N
     assert "finish-args-redundant-device-all" not in check.errors
 
 
+@pytest.mark.parametrize(
+    ("finish_args", "errors", "warnings"),
+    [
+        (
+            [
+                "--share=ipc",
+                "--share-if=ipc:!has-wayland",
+                "--socket=wayland",
+                "--socket=fallback-x11",
+            ],
+            {"finish-args-share-ipc-and-conditional"},
+            set(),
+        ),
+        (
+            ["--share=ipc", "--socket=wayland", "--socket=fallback-x11"],
+            set(),
+            {"finish-args-share-ipc-should-use-conditional-with-fallback-x11"},
+        ),
+        (
+            ["--share-if=ipc:!has-wayland", "--socket=x11"],
+            {"finish-args-share-ipc-conditional-with-x11"},
+            set(),
+        ),
+        (
+            ["--share-if=ipc:!has-wayland", "--socket=wayland"],
+            {"finish-args-share-ipc-conditional-without-x11-fallback"},
+            set(),
+        ),
+        (
+            ["--share-if=ipc:!has-wayland", "--socket=wayland", "--socket=fallback-x11"],
+            set(),
+            set(),
+        ),
+    ],
+)
+def test_manifest_share_ipc_conditional(
+    finish_args: list[str], errors: set[str], warnings: set[str]
+) -> None:
+    check = FinishArgsCheck()
+    check.check_manifest({"finish-args": finish_args})
+    assert {e for e in check.errors if "ipc" in e} == errors
+    assert {w for w in check.warnings if "ipc" in w} == warnings
+
+
 def test_manifest_finish_args_fs_negative() -> None:
     ret = run_checks("tests/manifests/finish_args_fs_negative.json")
     found_errors = set(ret["errors"])
