@@ -99,9 +99,7 @@ class FinishArgsCheck(Check):
         if "x11" in finish_args["socket"] and "wayland" in finish_args["socket"]:
             self.warnings.add("finish-args-contains-both-x11-and-wayland")
 
-        if (
-            "x11" in finish_args["socket"] or "fallback-x11" in finish_args["socket"]
-        ) and (
+        if ("x11" in finish_args["socket"] or "fallback-x11" in finish_args["socket"]) and (
             "fallback-share-ipc-if-not-wayland" not in present_cond_perm_idents
             and "ipc" not in finish_args["share"]
         ):
