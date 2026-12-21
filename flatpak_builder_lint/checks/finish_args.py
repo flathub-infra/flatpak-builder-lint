@@ -54,20 +54,17 @@ class FinishArgsCheck(Check):
             allowed_cond_perms[perm] for perm in cond_perms if perm in allowed_cond_perms
         }
 
-        if "ipc" in finish_args["share"]:
-            if "fallback-share-ipc-if-not-wayland" in present_cond_perm_idents:
-                self.errors.add("finish-args-share-ipc-and-conditional")
-                self.info.add(
-                    "finish-args-share-ipc-and-conditional: Remove one, depending on intent."
-                )
-
-            if "fallback-x11" in finish_args["socket"]:
-                self.warnings.add("finish-args-share-ipc-should-use-conditional-with-fallback-x11")
-                self.info.add(
-                    "finish-args-share-ipc-should-use-conditional-with-fallback-x11: Switch to"
-                    + " `--share-if=ipc:!has-wayland` instead of `--share=ipc`"
-                    + " if `--share=ipc` is used for X11 only"
-                )
+        if (
+            "ipc" in finish_args["share"]
+            and "fallback-share-ipc-if-not-wayland" not in present_cond_perm_idents
+            and "fallback-x11" in finish_args["socket"]
+        ):
+            self.warnings.add("finish-args-share-ipc-should-use-conditional-with-fallback-x11")
+            self.info.add(
+                "finish-args-share-ipc-should-use-conditional-with-fallback-x11: Switch to"
+                + " `--share-if=ipc:!has-wayland` instead of `--share=ipc`"
+                + " if `--share=ipc` is used for X11 only"
+            )
 
         if "fallback-share-ipc-if-not-wayland" in present_cond_perm_idents:
             if "x11" in finish_args["socket"]:
@@ -511,6 +508,10 @@ class FinishArgsCheck(Check):
                     key = "features"
                     value = f"if:{value}"
                 fa[key].add(value)
+
+        if "ipc" in fa["share"] and "if:ipc:!has-wayland" in fa["share"]:
+            self.errors.add("finish-args-share-ipc-and-conditional")
+            self.info.add("finish-args-share-ipc-and-conditional: Remove one, depending on intent.")
 
         self._validate(appid, fa)
 
