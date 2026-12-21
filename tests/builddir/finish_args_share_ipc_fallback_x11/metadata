@@ -1,0 +1,7 @@
+[Application]
+name=org.flathub.share_ipc_fallback_x11
+runtime=org.freedesktop.Platform/x86_64/23.08
+
+[Context]
+shared=ipc;
+sockets=wayland;fallback-x11;

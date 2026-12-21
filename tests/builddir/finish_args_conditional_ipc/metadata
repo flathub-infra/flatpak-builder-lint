@@ -1,0 +1,7 @@
+[Application]
+name=org.flathub.conditional_ipc
+runtime=org.freedesktop.Platform/x86_64/23.08
+
+[Context]
+shared=ipc;if:ipc:!has-wayland;
+sockets=wayland;fallback-x11;
