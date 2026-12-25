@@ -3270,5 +3270,10 @@
         "*": {
             "desktop-file-exec-not-found": "Predates this linter rule"
         }
+    },
+    "cx.modal.TestCenter": {
+        "stable": {
+            "finish-args-host-root-ro-filesystem-access": "Watches the host's $XDG_RUNTIME_DIR/.flatpak to detect started apps. Flatpak reserves that path inside the sandbox, so it is only reachable through /run/host/root"
+        }
     }
 }
