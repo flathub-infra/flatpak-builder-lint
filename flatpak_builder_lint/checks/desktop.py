@@ -77,8 +77,8 @@ def _is_app_executable(files: Gio.File, path: str) -> bool:
                 )
             except GLib.Error:
                 return False
-            if info.get_file_type() == Gio.FileType.SYMBOLIC_LINK:
-                target = info.get_symlink_target()
+            is_link = info.get_file_type() == Gio.FileType.SYMBOLIC_LINK
+            if is_link and (target := info.get_symlink_target()) is not None:
                 path = posixpath.join("/", *parts[: index - 1], target, *parts[index:])
                 break
         else:
